@@ -6,7 +6,7 @@
 - 💡 Full-stack developer, design engineer, and product builder.
 - 🛠️ I build digital experiences, developer tools, browser utilities, and Discord projects.
 - 🔍 Interested in reverse engineering, developer tools, and new technologies.
-- 🎌 Into technology, design, and anime.
+- 🎌 Into technology
 
 ## 📊 GitHub Stats
 <p align="center">
