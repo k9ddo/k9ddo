@@ -66,4 +66,4 @@
   <a href="https://www.linkedin.com/in/bimbisaar">LinkedIn · Bimbisaar</a>
 </p>
 
-<p align="center"><sub>Profile board layout inspired by my Discord reference. README template: <a href="https://www.gitskins.com/readme-builder?username=k9ddo&template=everything-hub&sort=trending">Everything Hub by GitSkins</a>.</sub></p>
+<p align="center"><sub>Profile board · README template: <a href="https://www.gitskins.com/readme-builder?username=k9ddo&template=everything-hub&sort=trending">Everything Hub by GitSkins</a>.</sub></p>
