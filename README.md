@@ -1,3 +1,5 @@
+![Animated GitHub Profile Hero](https://www.gitskins.com/api/section/hero?username=k9ddo&theme=github-dark&style=aura)
+
 ### Hello there 👋
 
 #### bimbisaar — Full-Stack Developer, Design Engineer & Product Builder
