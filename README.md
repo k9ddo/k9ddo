@@ -13,5 +13,5 @@
 
 | Project | Description |
 |---|---|
-| [BadgeUpgrader](https://github.com/k9ddo/BadgeUpgrader) | Discord badge leveling tool in Rust: Game Time, Game Variety, Go Live streaming, DAVE Watcher & 24-bit Rich TUI |
-| [Auto-connect](https://github.com/k9ddo/linkedin-auto-connect) | LinkedIn auto-connect CLI with 1-step cookie/cURL setup, dry-run preview, keyword filtering, and human-paced delays |
+| [BadgeForge](https://github.com/k9ddo/BadgeForge) | Discord badge leveling tool in Rust: Game Time, Game Variety, Go Live streaming, DAVE Watcher & 24-bit Rich TUI |
+| [net-connect](https://github.com/k9ddo/net-connect) | LinkedIn auto-connect CLI with 1-step cookie/cURL setup, dry-run preview, keyword filtering, and human-paced delays |
