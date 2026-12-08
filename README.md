@@ -10,18 +10,18 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=k9ddo&theme=github-dark&mode=dark&updated=20261208" alt="Bimbisaar's GitHub stats" width="49%" />
+  <img src="https://www.gitskins.com/api/section/stats?username=k9ddo&theme=github-dark&mode=dark&updated=20261209" alt="Bimbisaar's GitHub stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=k9ddo&theme=nightowl&hide_border=true&cache_seconds=3600" alt="Bimbisaar's GitHub streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=k9ddo&theme=github-dark&mode=dark&updated=20261208" alt="Languages and tools from my GitHub projects" />
+  <img src="https://www.gitskins.com/api/section/stack?username=k9ddo&theme=github-dark&mode=dark&updated=20261209" alt="Languages and tools from my GitHub projects" />
 </p>
 
 ## 📈 Contributions
 
 <p align="center">
-  <img height="320em" src="https://www.gitskins.com/api/section/heatmap?username=k9ddo&theme=github-dark&mode=dark&updated=20261208" alt="Bimbisaar's live GitHub contribution activity" />
+  <img height="320em" src="https://www.gitskins.com/api/section/heatmap?username=k9ddo&theme=github-dark&mode=dark&updated=20261209" alt="Bimbisaar's live GitHub contribution activity" />
 </p>
 
 ## 🧰 Languages & Tools
