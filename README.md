@@ -66,14 +66,14 @@ Most of my work revolves around web development, developer tools, automation, an
 
 ## 🛠️ Selected Projects
 
-| Project | What it does |
+| Project | Description |
 | --- | --- |
-| [Widget Image Studio](https://widgetimagestudio.vercel.app/) · [Source](https://github.com/k9ddo/WidgetCropper) | Browser-based image tools for cropping and preparing widget and social graphics. |
-| [ui-lint](https://github.com/k9ddo/ui-lint) | Design engineering QA for web interfaces, accessibility, and interaction patterns. |
-| [ProfileBadges](https://github.com/k9ddo/ProfileBadges) | Custom Discord profile badges, styling, presets, and a companion dashboard. |
-| [NetLatency](https://github.com/k9ddo/NetLatency) | Browser extension for page response time and DNS latency checks. |
-| [TrackFinder](https://github.com/k9ddo/TrackFinder) | Find music in videos across sites and prepare a yt-dlp command. |
-| [EmbedStudio](https://github.com/k9ddo/EmbedStudio) | Build Discord component link embeds with a live preview and HTML export. |
+| **[BadgePulse](https://github.com/k9ddo/BadgePulse)** ⭐ | **Major Project** — Discord profile badge automation, presence & activity utilities. |
+| **[Widget Image Studio](https://widgetimagestudio.vercel.app/)** · [Source](https://github.com/k9ddo/WidgetCropper) | Browser-based image tools for cropping and preparing widget and social graphics. |
+| **[ui-lint](https://github.com/k9ddo/ui-lint)** | Design engineering QA for web interfaces, accessibility, and interaction patterns. |
+| **[ProfileBadges](https://github.com/k9ddo/ProfileBadges)** | Custom Discord profile badges, styling, presets, and a companion dashboard. |
+| **[TrackFinder](https://github.com/k9ddo/TrackFinder)** | Find music in videos across sites and prepare a yt-dlp command. |
+| **[EmbedStudio](https://github.com/k9ddo/EmbedStudio)** | Build Discord component link embeds with a live preview and HTML export. |
 
 ## 🔗 Connect with Me
 <p align="center">
