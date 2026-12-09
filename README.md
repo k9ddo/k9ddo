@@ -1,12 +1,20 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Bimbisaar</h1>
+<h1 align="center">👋 Hey, I'm Bimbisaar</h1>
+<p align="center"><strong>Full-Stack Developer · Design Engineer · Product Builder</strong></p>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated banner" width="100%" />
 
 ## 📌 About Me
-- 💡 Full-stack developer, design engineer, and product builder.
-- 🛠️ I build digital experiences, developer tools, browser utilities, and Discord projects.
-- 🔍 Interested in reverse engineering, developer tools, and new technologies.
-- 🎌 Into technology
+
+I like building things that solve real problems — from small developer utilities to complete products.
+
+Most of my work revolves around web development, developer tools, automation, and Discord projects. I enjoy experimenting with new technologies, exploring how things work under the hood, and turning random ideas into usable software.
+
+### What I'm into
+- Building useful products and developer-focused tools
+- Frontend engineering and clean UI experiences
+- Python, TypeScript, JavaScript and Rust
+- Browser extensions, automation and integrations
+- Exploring new technologies and learning by building
 
 ## 📊 GitHub Stats
 <p align="center">
@@ -69,8 +77,8 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://github.com/k9ddo"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/GitHub.svg" alt="GitHub" width="40" height="40" /></a>
+  <a href="https://github.com/k9ddo"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" /></a>
   <a href="https://www.linkedin.com/in/bimbisaar"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" /></a>
 </p>
 
-<p align="center"><sub>Bimbisaar · README layout: <a href="https://www.gitskins.com/readme-builder?username=k9ddo&template=everything-hub&sort=trending">Everything Hub by GitSkins</a></sub></p>
+<p align="center"><sub>Made by Bimbisaar</sub></p>
