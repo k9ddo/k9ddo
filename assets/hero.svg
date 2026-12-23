@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" fill="none">
+  <defs>
+    <clipPath id="clip"><rect width="900" height="340" rx="22"/></clipPath>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="58"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2A2926" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A6A199" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2A2926" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2F0EC" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#F2F0EC" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#8EA0FF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F2F0EC" stop-opacity="1"/>
+    </linearGradient>
+    <style>
+      .eyebrow { font: 500 11px 'SFMono-Regular', ui-monospace, 'Cascadia Mono', Consolas, monospace; letter-spacing: 0.2em; fill: #8C877F; }
+      .name { font: 400 78px Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif; letter-spacing: -0.025em; fill: #F2F0EC; }
+      .dot { fill: #6FC2B2; }
+      .sub { font: 400 15.5px -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 0.015em; fill: #A6A199; }
+      .meta { font: 400 11.5px 'SFMono-Regular', ui-monospace, 'Cascadia Mono', Consolas, monospace; letter-spacing: 0.06em; fill: #8C877F; }
+      .r1 { opacity: 0; animation: rise 0.9s cubic-bezier(0.22,1,0.36,1) 0.12s forwards; }
+      .r2 { opacity: 0; animation: rise 1.05s cubic-bezier(0.22,1,0.36,1) 0.30s forwards; }
+      .r3 { opacity: 0; animation: rise 1.0s cubic-bezier(0.22,1,0.36,1) 0.54s forwards; }
+      .r4 { opacity: 0; animation: rise 1.0s cubic-bezier(0.22,1,0.36,1) 0.72s forwards; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .o1 { animation: d1 17s ease-in-out infinite alternate; }
+      .o2 { animation: d2 21s ease-in-out infinite alternate; }
+      .o3 { animation: d3 19s ease-in-out infinite alternate; }
+      @keyframes d1 { from { transform: translate(-18px, -10px) scale(1); } to { transform: translate(42px, 24px) scale(1.08); } }
+      @keyframes d2 { from { transform: translate(20px, 14px) scale(1.04); } to { transform: translate(-44px, -22px) scale(0.96); } }
+      @keyframes d3 { from { transform: translate(0px, 10px) scale(0.95); } to { transform: translate(32px, -24px) scale(1.07); } }
+      .breath { animation: breath 5s ease-in-out infinite; }
+      @keyframes breath { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="900" height="340" fill="#141413"/>
+
+    <!-- Silky blurred ambient mesh -->
+    <g filter="url(#blur)" opacity="0.22">
+      <ellipse class="o1" cx="190" cy="84" rx="230" ry="150" fill="#8EA0FF"/>
+      <ellipse class="o2" cx="730" cy="260" rx="250" ry="160" fill="#DF9E82"/>
+      <ellipse class="o3" cx="620" cy="68" rx="190" ry="120" fill="#6FC2B2"/>
+    </g>
+
+    <!-- Ultra-subtle inner editorial frame (never crosses corner text) -->
+    <rect x="64" y="64" width="772" height="212" rx="12" stroke="#F2F0EC" stroke-opacity="0.05" stroke-width="1" fill="none"/>
+
+    <!-- Paper grain overlay -->
+    <rect width="900" height="340" filter="url(#grain)" opacity="0.032"/>
+
+    <!-- Corner registration marks (editorial print detail) -->
+    <text class="meta" x="34" y="42">PORTFOLIO / 2026</text>
+    <g transform="translate(866, 38)">
+      <circle class="breath" cx="-46" cy="0" r="2.8" fill="#6FC2B2"/>
+      <text class="meta" x="0" y="4" text-anchor="end">K9DDO</text>
+    </g>
+
+    <!-- Main centerpiece typography -->
+    <text class="eyebrow r1" x="450" y="114" text-anchor="middle">PUNE, INDIA  ·  GITHUB.COM/K9DDO</text>
+    <text class="name r2" x="450" y="192" text-anchor="middle">Bimbisaar<tspan class="dot">.</tspan></text>
+    <rect class="r3" x="310" y="216" width="280" height="1" fill="url(#rule)"/>
+    <text class="sub r3" x="450" y="248" text-anchor="middle">Student · Open-Source Contributor · Bot Developer</text>
+
+    <!-- Bottom editorial caption -->
+    <text class="meta r4" x="34" y="312">bimbisaar.is-a.dev</text>
+    <text class="meta r4" x="866" y="312" text-anchor="end">4,348 contributions · 79 merged PRs</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="339" rx="21.5" stroke="#2A2926"/>
+</svg>

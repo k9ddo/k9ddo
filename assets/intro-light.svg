@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" fill="none">
+  <defs>
+    <clipPath id="ic"><rect width="900" height="224" rx="20"/></clipPath>
+    <linearGradient id="sunray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A3823D" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#A3823D" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .eyebrow { font: 500 10.5px 'SFMono-Regular', ui-monospace, 'Cascadia Mono', Consolas, monospace; letter-spacing: 0.16em; fill: #6A655D; }
+      .lead { font: 400 22px Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif; letter-spacing: -0.015em; fill: #171614; }
+      .body { font: 400 14.5px -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #55514B; }
+      .sway { transform-origin: 68px 142px; animation: sway 7s ease-in-out infinite; }
+      @keyframes sway { 0%, 100% { transform: rotate(-1.5deg); } 50% { transform: rotate(2deg); } }
+      .cloud { animation: cloud 18s ease-in-out infinite alternate; }
+      @keyframes cloud { from { transform: translateX(-8px); } to { transform: translateX(10px); } }
+      .steam1 { animation: stm 4.2s ease-in-out infinite; }
+      .steam2 { animation: stm 4.2s ease-in-out 1.6s infinite; }
+      @keyframes stm {
+        0% { opacity: 0; transform: translateY(5px); }
+        45% { opacity: 0.65; }
+        100% { opacity: 0; transform: translateY(-9px); }
+      }
+      .mote { animation: mote 6s ease-in-out infinite; }
+      .mote2 { animation: mote 7.5s ease-in-out 1.8s infinite; }
+      @keyframes mote {
+        0%, 100% { opacity: 0.18; transform: translateY(0px); }
+        50% { opacity: 0.72; transform: translateY(-6px); }
+      }
+      .cardfloat { animation: cfloat 6.5s ease-in-out infinite; }
+      @keyframes cfloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#ic)">
+    <rect width="900" height="224" fill="#FAF9F7"/>
+
+    <!-- Left editorial intro copy -->
+    <text class="eyebrow" x="48" y="54">01 / ABOUT</text>
+    <text class="lead" x="48" y="92">Curious about how things feel</text>
+    <text class="lead" x="48" y="120">and how they work underneath.</text>
+    <text class="body" x="48" y="156">Computer science student building thoughtful web utilities,</text>
+    <text class="body" x="48" y="178">Discord plugins &amp; bots, and contributing to open source.</text>
+
+    <!-- Hairline divider -->
+    <line x1="572" y1="34" x2="572" y2="190" stroke="#DBD6CD"/>
+
+    <!-- Right bespoke editorial study-corner vignette -->
+    <g transform="translate(606, 20)">
+      <!-- Arched window -->
+      <path d="M126 140 V68 A46 46 0 0 1 218 68 V140 Z" fill="#F1EFEA" stroke="#C6C0B5"/>
+      <!-- Drifting soft cloud shapes clipped inside window -->
+      <clipPath id="win"><path d="M127 139 V68 A45 45 0 0 1 217 68 V139 Z"/></clipPath>
+      <g clip-path="url(#win)">
+        <polygon points="120,20 220,20 220,140 90,140" fill="url(#sunray)"/>
+        <circle cx="192" cy="56" r="11" fill="#A3823D" opacity="0.6"/>
+        <g class="cloud" opacity="0.78">
+          <rect x="132" y="78" width="44" height="10" rx="5" fill="#FFFFFF" stroke="#DBD6CD" stroke-width="0.7"/>
+          <rect x="152" y="96" width="38" height="8" rx="4" fill="#FFFFFF" stroke="#DBD6CD" stroke-width="0.7"/>
+        </g>
+        <!-- Window mullions -->
+        <line x1="172" y1="22" x2="172" y2="140" stroke="#C6C0B5" stroke-width="0.9" opacity="0.7"/>
+        <line x1="126" y1="96" x2="218" y2="96" stroke="#C6C0B5" stroke-width="0.9" opacity="0.7"/>
+      </g>
+
+      <!-- Floating dust motes -->
+      <circle class="mote" cx="104" cy="56" r="2" fill="#A3823D"/>
+      <circle class="mote2" cx="238" cy="86" r="1.8" fill="#2E7D6F"/>
+      <circle class="mote" cx="148" cy="40" r="1.4" fill="#4458B8"/>
+
+      <!-- Botanical vase + gently swaying leaves -->
+      <g class="sway">
+        <path d="M68 142 C66 116 58 92 44 74" stroke="#2E7D6F" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <path d="M68 142 C72 112 80 86 90 66" stroke="#2E7D6F" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <path d="M44 74 C36 62 46 52 54 64 C56 68 50 75 44 74 Z" fill="#2E7D6F" opacity="0.52"/>
+        <path d="M58 100 C44 96 42 84 54 88 C60 90 62 96 58 100 Z" fill="#2E7D6F" opacity="0.4"/>
+        <path d="M90 66 C86 52 100 50 98 64 C97 68 92 69 90 66 Z" fill="#2E7D6F" opacity="0.58"/>
+        <path d="M77 104 C90 96 98 102 88 112 C83 114 78 109 77 104 Z" fill="#2E7D6F" opacity="0.38"/>
+      </g>
+      <path d="M54 140 h28 l-4 26 h-20 Z" fill="#F1EFEA" stroke="#C6C0B5"/>
+
+      <!-- Open notebook on desk -->
+      <g class="cardfloat">
+        <rect x="98" y="142" width="76" height="24" rx="5" fill="#FFFFFF" stroke="#C6C0B5"/>
+        <line x1="136" y1="142" x2="136" y2="166" stroke="#C6C0B5"/>
+        <line x1="106" y1="150" x2="128" y2="150" stroke="#4458B8" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+        <line x1="106" y1="156" x2="122" y2="156" stroke="#55514B" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+        <line x1="144" y1="150" x2="164" y2="150" stroke="#55514B" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+        <line x1="144" y1="156" x2="158" y2="156" stroke="#B86B4E" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+      </g>
+
+      <!-- Ceramic coffee mug with delicate steam -->
+      <path class="steam1" d="M204 132 Q200 124 205 117" stroke="#B86B4E" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+      <path class="steam2" d="M212 134 Q216 126 211 118" stroke="#B86B4E" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+      <rect x="196" y="140" width="24" height="26" rx="6" fill="#FFFFFF" stroke="#C6C0B5"/>
+      <path d="M220 147 h4 a5 5 0 0 1 0 10 h-4" stroke="#C6C0B5" stroke-width="1.5" fill="none"/>
+
+      <!-- Desk surface line -->
+      <line x1="20" y1="166" x2="256" y2="166" stroke="#C6C0B5" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="223" rx="19.5" stroke="#E3DFD7"/>
+</svg>

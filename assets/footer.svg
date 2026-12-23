@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" fill="none">
+  <defs>
+    <clipPath id="fc"><rect width="900" height="184" rx="20"/></clipPath>
+    <linearGradient id="silk1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8EA0FF" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#6FC2B2" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#DF9E82" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="silk2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B29CE0" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#8EA0FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6FC2B2" stop-opacity="0.09"/>
+    </linearGradient>
+    <style>
+      .line { font: 400 24px Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif; font-style: italic; letter-spacing: -0.01em; fill: #F2F0EC; }
+      .meta { font: 400 11px 'SFMono-Regular', ui-monospace, 'Cascadia Mono', Consolas, monospace; letter-spacing: 0.14em; fill: #8C877F; }
+      .w1 { animation: w1 14s ease-in-out infinite alternate; }
+      .w2 { animation: w2 18s ease-in-out infinite alternate; }
+      @keyframes w1 { from { transform: translateX(-20px); } to { transform: translateX(22px); } }
+      @keyframes w2 { from { transform: translateX(18px); } to { transform: translateX(-18px); } }
+      .sig {
+        stroke: #A6A199;
+        stroke-width: 1.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+        stroke-dasharray: 220;
+        stroke-dashoffset: 220;
+        animation: draw 4.2s cubic-bezier(0.37,0,0.63,1) 0.4s infinite alternate;
+      }
+      @keyframes draw {
+        0% { stroke-dashoffset: 220; opacity: 0.25; }
+        65%, 100% { stroke-dashoffset: 0; opacity: 0.85; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#fc)">
+    <rect width="900" height="184" fill="#141413"/>
+
+    <!-- Soft flowing layered silk gradients kept cleanly BELOW text -->
+    <path class="w2" d="M-50 142 Q 220 116 470 140 T 950 132 L 950 198 L -50 198 Z" fill="url(#silk2)"/>
+    <path class="w1" d="M-50 152 Q 190 130 450 150 T 950 144 L 950 198 L -50 198 Z" fill="url(#silk1)"/>
+
+    <!-- Minimal animated calligraphic signature mark -->
+    <path class="sig" d="M392 42 C400 22 416 20 414 36 C412 44 400 44 402 38 C412 30 426 38 432 42 C438 46 448 28 456 36 C464 44 478 34 508 36"/>
+
+    <text class="line" x="450" y="80" text-anchor="middle">Always curious. Always building.</text>
+    <text class="meta" x="450" y="106" text-anchor="middle">BIMBISAAR · @K9DDO</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="183" rx="19.5" stroke="#2A2926"/>
+</svg>

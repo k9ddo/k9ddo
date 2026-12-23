@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" fill="none">
+  <defs>
+    <clipPath id="sc"><rect width="900" height="214" rx="20"/></clipPath>
+    <style>
+      .eyebrow { font: 500 10.5px 'SFMono-Regular', ui-monospace, 'Cascadia Mono', Consolas, monospace; letter-spacing: 0.16em; fill: #8C877F; }
+      .item { font: 450 14px -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F2F0EC; }
+      .icon { stroke: #A6A199; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; fill: none; animation: pulse 6s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <g clip-path="url(#sc)">
+    <rect width="900" height="214" fill="#141413"/>
+    <line x1="308" y1="36" x2="308" y2="180" stroke="#2D2C28"/>
+    <line x1="604" y1="36" x2="604" y2="180" stroke="#2D2C28"/>
+    <text class="eyebrow" x="48" y="46">LANGUAGES</text>
+    <g transform="translate(48, 65)"><g class="icon" style="animation-delay:1.20s"><rect x="1" y="1" width="14" height="14" rx="3"/><text x="8" y="11" text-anchor="middle" stroke="none" fill="#A6A199" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8" font-weight="600" letter-spacing="-0.2">TS</text></g></g><text class="item" x="76" y="77">TypeScript</text>
+    <g transform="translate(48, 97)"><g class="icon" style="animation-delay:1.85s"><rect x="1" y="1" width="14" height="14" rx="3"/><text x="8" y="11" text-anchor="middle" stroke="none" fill="#A6A199" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8" font-weight="600" letter-spacing="-0.2">JS</text></g></g><text class="item" x="76" y="109">JavaScript</text>
+    <g transform="translate(48, 129)"><g class="icon" style="animation-delay:2.50s"><rect x="3" y="2" width="10" height="6" rx="2.5"/><rect x="3" y="8" width="10" height="6" rx="2.5"/><circle cx="6" cy="5" r="0.6"/><circle cx="10" cy="11" r="0.6"/></g></g><text class="item" x="76" y="141">Python</text>
+    <g transform="translate(48, 161)"><g class="icon" style="animation-delay:3.15s"><circle cx="8" cy="8" r="4.8"/><circle cx="8" cy="8" r="1.9"/><path d="M8 1.5v1.7M8 12.8v1.7M1.5 8h1.7M12.8 8h1.7M3.4 3.4l1.2 1.2M11.4 11.4l1.2 1.2M12.6 3.4l-1.2 1.2M4.6 11.4l-1.2 1.2"/></g></g><text class="item" x="76" y="173">Rust</text>
+    <text class="eyebrow" x="344" y="46">INTERFACES</text>
+    <g transform="translate(344, 65)"><g class="icon" style="animation-delay:1.60s"><circle cx="8" cy="8" r="1.4"/><ellipse cx="8" cy="8" rx="6.5" ry="2.6"/><ellipse cx="8" cy="8" rx="6.5" ry="2.6" transform="rotate(60 8 8)"/></g></g><text class="item" x="372" y="77">React</text>
+    <g transform="translate(344, 97)"><g class="icon" style="animation-delay:2.25s"><circle cx="8" cy="8" r="6"/><path d="M6 11V5l5 7"/></g></g><text class="item" x="372" y="109">Next.js</text>
+    <g transform="translate(344, 129)"><g class="icon" style="animation-delay:2.90s"><path d="M2 7c1.5-2 3.5-2 5 0s3.5 2 5 0M4 11c1.5-2 3.5-2 5 0s3.5 2 5 0"/></g></g><text class="item" x="372" y="141">Tailwind CSS</text>
+    <g transform="translate(344, 161)"><g class="icon" style="animation-delay:3.55s"><path d="M5 4L2 8l3 4M11 4l3 4-3 4"/></g></g><text class="item" x="372" y="173">HTML &amp; CSS</text>
+    <text class="eyebrow" x="640" y="46">RUNTIME &amp; CRAFT</text>
+    <g transform="translate(640, 65)"><g class="icon" style="animation-delay:0.00s"><polygon points="8,1.5 14,5 14,11 8,14.5 2,11 2,5"/></g></g><text class="item" x="668" y="77">Node.js</text>
+    <g transform="translate(640, 97)"><g class="icon" style="animation-delay:0.65s"><path d="M4 11h8a2.5 2.5 0 0 0 0-5 3.5 3.5 0 0 0-6.8-1A2.2 2.2 0 0 0 4 11Z"/></g></g><text class="item" x="668" y="109">Cloudflare</text>
+    <g transform="translate(640, 129)"><g class="icon" style="animation-delay:1.30s"><polygon points="8,3 14,13 2,13"/></g></g><text class="item" x="668" y="141">Vercel</text>
+    <g transform="translate(640, 161)"><g class="icon" style="animation-delay:1.95s"><circle cx="5" cy="4" r="1.6"/><circle cx="11" cy="8" r="1.6"/><circle cx="5" cy="12" r="1.6"/><path d="M5 5.6v4.8M6.6 8H9.4"/></g></g><text class="item" x="668" y="173">Git &amp; CLI</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="213" rx="19.5" stroke="#2A2926"/>
+</svg>

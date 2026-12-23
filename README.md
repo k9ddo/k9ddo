@@ -1,84 +1,128 @@
-<h1 align="center">👋 Hey, I'm Bimbisaar</h1>
-<p align="center"><strong>Full-Stack Developer · Design Engineer · Product Builder</strong></p>
+<div align="center">
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated banner" width="100%" />
+<a href="https://bimbisaar.is-a.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img alt="Bimbisaar — Student, Open-Source Contributor, Bot Developer" src="assets/hero.svg" width="100%" />
+  </picture>
+</a>
 
-## 📌 About Me
+<br />
 
-I like building things that solve real problems — from small developer utilities to complete products.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg" />
+  <img alt="About Bimbisaar" src="assets/intro.svg" width="100%" />
+</picture>
 
-Most of my work revolves around web development, developer tools, automation, and Discord projects. I enjoy experimenting with new technologies, exploring how things work under the hood, and turning random ideas into usable software.
+<br />
 
-### What I'm into
-- Building useful products and developer-focused tools
-- Frontend engineering and clean UI experiences
-- Python, TypeScript, JavaScript and Rust
-- Browser extensions, automation and integrations
-- Exploring new technologies and learning by building
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-work.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-work-light.svg" />
+  <img alt="Selected Work" src="assets/section-work.svg" width="100%" />
+</picture>
 
-## 📊 GitHub Stats
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/ProfileBadges">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-profilebadges.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-profilebadges-light.svg" />
+          <img alt="ProfileBadges" src="assets/project-profilebadges.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/pulse-ui">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-pulseui.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-pulseui-light.svg" />
+          <img alt="pulse-ui" src="assets/project-pulseui.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/ui-lint">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-uilint.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-uilint-light.svg" />
+          <img alt="ui-lint" src="assets/project-uilint.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/WidgetCropper">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-widgetcropper.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-widgetcropper-light.svg" />
+          <img alt="Widget Image Studio" src="assets/project-widgetcropper.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/TrackFinder">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-trackfinder.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-trackfinder-light.svg" />
+          <img alt="TrackFinder" src="assets/project-trackfinder.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/EmbedStudio">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-embedstudio.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-embedstudio-light.svg" />
+          <img alt="EmbedStudio" src="assets/project-embedstudio.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<a href="https://github.com/k9ddo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg" />
+    <img alt="Open-source contributions and activity" src="assets/contributions.svg" width="100%" />
+  </picture>
+</a>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-light.svg" />
+  <img alt="Stack" src="assets/section-stack.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img alt="Technology stack" src="assets/stack.svg" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+  <img alt="Always curious. Always building." src="assets/footer.svg" width="100%" />
+</picture>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=k9ddo&theme=github-dark&mode=dark&updated=202612230347" alt="Bimbisaar's GitHub stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=k9ddo&theme=nightowl&hide_border=true&cache_seconds=3600" alt="Bimbisaar's GitHub streak" width="49%" />
+  <a href="https://bimbisaar.is-a.dev/">Website</a> ·
+  <a href="https://github.com/k9ddo">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/bimbisaar">LinkedIn</a>
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=k9ddo&theme=github-dark&mode=dark&updated=202612230347" alt="Languages and tools from my GitHub projects" />
-</p>
-
-## 📈 Contributions
-
-<p align="center">
-  <img height="320em" src="https://www.gitskins.com/api/section/heatmap?username=k9ddo&theme=github-dark&mode=dark&updated=202612230347" alt="Bimbisaar's live GitHub contribution activity" />
-</p>
-
-## 🧰 Languages & Tools
-
-> ### Programming Languages
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" width="48" height="48" />
-</p>
-
-> ### Frontend
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" />
-</p>
-
-> ### Backend & Cloud
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" alt="Vercel" width="48" height="48" />
-</p>
-
-> ### Tools
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="48" height="48" />
-</p>
-
-## 🛠️ Selected Projects
-
-| Project | Description |
-| --- | --- |
-| **[BadgePulse](https://github.com/k9ddo/BadgePulse)** ⭐ | **Major Project** — Discord profile badge automation, presence & activity utilities. |
-| **[Widget Image Studio](https://widgetimagestudio.vercel.app/)** · [Source](https://github.com/k9ddo/WidgetCropper) | Browser-based image tools for cropping and preparing widget and social graphics. |
-| **[ui-lint](https://github.com/k9ddo/ui-lint)** | Design engineering QA for web interfaces, accessibility, and interaction patterns. |
-| **[ProfileBadges](https://github.com/k9ddo/ProfileBadges)** | Custom Discord profile badges, styling, presets, and a companion dashboard. |
-| **[TrackFinder](https://github.com/k9ddo/TrackFinder)** | Find music in videos across sites and prepare a yt-dlp command. |
-| **[EmbedStudio](https://github.com/k9ddo/EmbedStudio)** | Build Discord component link embeds with a live preview and HTML export. |
-
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://github.com/k9ddo"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" /></a>
-  <a href="https://www.linkedin.com/in/bimbisaar"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" /></a>
-</p>
-
-<p align="center"><sub>Made by Bimbisaar</sub></p>
+</div>
