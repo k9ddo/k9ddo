@@ -1,3 +1,5 @@
+<div align="center">
+
 <a href="https://bimbisaar.is-a.dev/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg" />
@@ -6,8 +8,116 @@
   </picture>
 </a>
 
-<h1 align="center">Hey, I'm Bimbisaar</h1>
-<p align="center"><strong>Full-Stack Developer · Design Engineer · Open-Source Contributor</strong></p>
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg" />
+  <img alt="About Bimbisaar" src="assets/intro.svg" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-work.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-work-light.svg" />
+  <img alt="Selected Work" src="assets/section-work.svg" width="100%" />
+</picture>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/ProfileBadges">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-profilebadges.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-profilebadges-light.svg" />
+          <img alt="ProfileBadges" src="assets/project-profilebadges.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/pulse-ui">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-pulseui.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-pulseui-light.svg" />
+          <img alt="pulse-ui" src="assets/project-pulseui.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/ui-lint">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-uilint.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-uilint-light.svg" />
+          <img alt="ui-lint" src="assets/project-uilint.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/WidgetCropper">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-widgetcropper.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-widgetcropper-light.svg" />
+          <img alt="Widget Image Studio" src="assets/project-widgetcropper.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/TrackFinder">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-trackfinder.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-trackfinder-light.svg" />
+          <img alt="TrackFinder" src="assets/project-trackfinder.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/k9ddo/EmbedStudio">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-embedstudio.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/project-embedstudio-light.svg" />
+          <img alt="EmbedStudio" src="assets/project-embedstudio.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<a href="https://github.com/k9ddo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg" />
+    <img alt="Open-source contributions and activity" src="assets/contributions.svg" width="100%" />
+  </picture>
+</a>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-light.svg" />
+  <img alt="Stack" src="assets/section-stack.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img alt="Technology stack" src="assets/stack.svg" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+  <img alt="Always curious. Always building." src="assets/footer.svg" width="100%" />
+</picture>
 
 <p align="center">
   <a href="https://bimbisaar.is-a.dev/">Website</a> ·
@@ -15,64 +125,4 @@
   <a href="https://www.linkedin.com/in/bimbisaar">LinkedIn</a>
 </p>
 
----
-
-## About Me
-
-I like building practical software — from zero-dependency developer CLIs and MCP servers to browser extensions, Discord tooling, and clean React interfaces. Most of my time goes into shipping small, reliable tools and contributing upstream fixes across open-source projects.
-
-- **Focus:** Developer tooling, AI/agent infrastructure, Discord ecosystems, and frontend craft
-- **Languages:** TypeScript, JavaScript, Python, and Rust
-- **Open source:** **100** merged PRs across **35** external repositories in the last 12 months
-
-## Selected Projects
-
-| Project | Stack | Description |
-| --- | --- | --- |
-| **[meta-lint](https://github.com/k9ddo/meta-lint)** | JavaScript | Zero-dependency CLI and library to audit OpenGraph, Twitter/X, Discord, and Threads meta tags. |
-| **[mcp-meta-audit](https://github.com/k9ddo/mcp-meta-audit)** | JavaScript | Zero-dependency stdio MCP server for auditing live URLs, social meta tags, JSON-LD, and robots/sitemap. |
-| **[ui-lint](https://github.com/k9ddo/ui-lint)** | JavaScript | Design engineering QA CLI and AI agent skill for Next.js, React, and Tailwind CSS. |
-| **[pulse-ui](https://github.com/k9ddo/pulse-ui)** | TypeScript | Copy-pasteable 60fps React, TypeScript, and Tailwind CSS micro-interaction primitives with zero runtime animation dependencies. |
-| **[TrackFinder](https://github.com/k9ddo/TrackFinder)** | JavaScript | Identify music playing in videos across YouTube, Instagram, X, and Reddit, and copy a `yt-dlp` command. UI adopts each site's own CSS. |
-
-## Open Source Highlights
-
-**100** external PRs merged (**104** total) across **35** repositories in the last 12 months — including bug fixes, tests, security/CI improvements, and docs.
-
-| Repository | Merged PRs | Stars |
-| --- | ---: | ---: |
-| **[is-a-dev/register](https://github.com/is-a-dev/register)** | 1 | 12.3k |
-| **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** | 1 | 7.6k |
-| **[study8677/repobrain](https://github.com/study8677/repobrain)** | 1 | 1.4k |
-| **[decionis/agentsafe](https://github.com/decionis/agentsafe)** | 1 | 650 |
-| **[OWASP/DockSec](https://github.com/OWASP/DockSec)** | 1 | 540 |
-| **[ClickHouse/loom](https://github.com/ClickHouse/loom)** | 2 | 411 |
-| **[p10node/office-engine](https://github.com/p10node/office-engine)** | 1 | 325 |
-| **[NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse)** | 3 | 33 |
-| **[AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)** | 12 | 34 |
-| **[dide0x0/pamyat](https://github.com/dide0x0/pamyat)** | 7 | 3 |
-| **[jeeem/chunk-reload](https://github.com/jeeem/chunk-reload)** | 17 | 4 |
-| **[PicadoLabs/ai-model-router](https://github.com/PicadoLabs/ai-model-router)** | 4 | 7 |
-
-## Stack
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" width="38" height="38" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="38" height="38" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="38" height="38" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="38" height="38" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" alt="Vercel" width="38" height="38" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="38" height="38" />
-</p>
-
-<br />
-
-<p align="center"><sub>Pune, India · <a href="https://bimbisaar.is-a.dev/">bimbisaar.is-a.dev</a></sub></p>
+</div>
