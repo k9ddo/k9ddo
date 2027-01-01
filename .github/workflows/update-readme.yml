@@ -13,14 +13,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Update cache-buster date in README.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh SVG stats and heatmap
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_USERNAME: k9ddo
+        run: python .github/scripts/update_stats.py
+      - name: Commit updated SVGs
         run: |
-          TODAY=$(date -u +%Y%m%d)
-          sed -i -E "s/updated=[0-9]{8}/updated=${TODAY}/g" README.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet README.md; then
-            git add README.md
-            git commit -m "chore: refresh README stats cache"
+          if ! git diff --quiet assets/; then
+            git add assets/hero.svg assets/hero-light.svg assets/contributions.svg assets/contributions-light.svg
+            git commit -m "chore: refresh profile SVG stats"
             git push
           fi
