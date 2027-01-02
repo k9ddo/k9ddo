@@ -15,7 +15,7 @@
 
     <!-- Header -->
     <text class="eyebrow" x="48" y="42">03 / OPEN SOURCE &amp; ACTIVITY</text>
-    <text class="stat" x="48" y="71">4,506</text>
+    <text class="stat" x="48" y="71">4,508</text>
     <text class="statsub" x="122" y="70">contributions in the last year</text>
 
     <!-- Real GitHub contribution heatmap -->
@@ -298,6 +298,7 @@
     <rect x="582.3" y="127.1" width="10.5" height="10.5" rx="2.6" fill="#529D8E"><animate attributeName="opacity" values="0.72;1;0.72" dur="4.90s" begin="1.98s" repeatCount="indefinite"/></rect>
     <rect x="582.3" y="140.8" width="10.5" height="10.5" rx="2.6" fill="#C7E4DD"/>
     <rect x="582.3" y="154.5" width="10.5" height="10.5" rx="2.6" fill="#C7E4DD"/>
+    <rect x="582.3" y="168.2" width="10.5" height="10.5" rx="2.6" fill="#C7E4DD"/>
 
     <!-- Subtle legend -->
     <g transform="translate(48, 206)">
